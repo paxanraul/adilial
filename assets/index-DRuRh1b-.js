@@ -29,7 +29,7 @@
       <span class="catalog-count">${re(e.length)}</span>
       <label class="sort"><span class="sr-only">Сортировка</span>
         <select id="sort-order">
-          ${[["","По умолчанию"],["asc","Сначала дешевле"],["desc","Сначала дороже"]].map(([a,s])=>`<option value="${a}" ${a===i.sort?"selected":""}>${s}</option>`).join("")}
+          ${[["","По умолчанию"],["desc","По убыванию цены"],["asc","По возрастанию цены"]].map(([a,s])=>`<option value="${a}" ${a===i.sort?"selected":""}>${s}</option>`).join("")}
         </select>${c("down")}
       </label>
     </div>
