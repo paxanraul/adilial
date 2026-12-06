@@ -36,7 +36,7 @@
     ${t.length?U(t):P("search","Ничего не нашли","Попробуйте изменить запрос или сбросить поиск.","Сбросить поиск",u.catalog)}
   </div>`}function Lt(t){const e=new Intl.PluralRules("ru").select(t);return`${t} ${{one:"товар",few:"товара",many:"товаров",other:"товара"}[e]}`}function P(t,e,a,s,o){return`<section class="empty">
     <span class="empty-symbol">${c(t)}</span>
-    <h2>${e}</h2><p>${a}</p>
+    <h2>${e}</h2>${a?`<p>${a}</p>`:""}
     <a class="button button--primary" href="${o}">${s}</a>
   </section>`}function U(t){return`<div class="product-grid">${t.map(Pt).join("")}</div>`}function C(t,e,a=!0,s=!1){return`<img src="/adilial/images/${t}.webp" alt="${v(e)}" width="${s?750:540}" height="${s?900:660}" ${a?'loading="lazy"':""} decoding="async" draggable="false">`}function Z(t,e,a=0){const s=t.colors[a].photos,o=e==="card",r=`${t.name}, ${t.colors[a].name.toLocaleLowerCase("ru")}`;return`<div class="gallery gallery--${e}" data-gallery="${e}:${t.id}:${a}">
     <div class="gallery-track" ${s.length>1?'tabindex="0"':""} aria-label="${v(`Фото: ${t.name}`)}">
@@ -60,7 +60,7 @@
     </div>
   </article>`}function Ct(){const t=H.filter(e=>b.has(e.id));return`<div class="shell content-shell">
     ${z("Избранное")}
-    ${t.length?U(t):P("heart","В избранном пока пусто","Нажмите на сердечко, чтобы сохранить понравившуюся вещь.","Перейти к товарам",u.catalog)}
+    ${t.length?U(t):P("heart","В избранном пока ничего нет","","Перейти к товарам",u.catalog)}
   </div>`}function nt(t){return{size:t.sizes.length===1?t.sizes[0]:null,color:t.colors.length===1?0:null}}function Y(t){return T.has(t.id)||T.set(t.id,nt(t)),T.get(t.id)}function it(t,e){return t.sizes.length?`<fieldset class="options size-options" data-option-group="size">
     <legend>Размер</legend>
     <div class="size-list">${t.sizes.map(a=>`<label class="size-option"><input class="sr-only" type="radio" name="size" value="${a}" ${a===e.size?"checked":""}><span>${a}</span></label>`).join("")}</div>
@@ -125,7 +125,7 @@
       <div><strong>Итого</strong><strong>${$(t)}</strong></div>
       <a class="button button--secondary" href="${u.catalog}">Продолжить покупки</a>
     </aside>
-  </div>`:P("bag","Корзина пуста","Перейдите в каталог, чтобы выбрать товары.","Перейти к товарам",u.catalog);return`<div class="shell content-shell">
+  </div>`:P("bag","Корзина пустая","Перейдите в каталог, чтобы выбрать товары.","Перейти к товарам",u.catalog);return`<div class="shell content-shell">
     ${z(e?`Корзина (${e})`:"Корзина")}
     ${a}
     <aside class="cart-telegram" aria-label="Telegram">
