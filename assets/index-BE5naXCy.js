@@ -37,7 +37,7 @@
     <div class="gallery-track" ${s.length>1?'tabindex="0"':""} aria-label="${y(`Фото: ${e.name}`)}">
       ${s.map((n,u)=>{const x=M(n,`${r}, фото ${u+1}`,o||u>0,!o);return o?`<a class="gallery-shot" href="${E(e)}" tabindex="-1">${x}</a>`:`<div class="gallery-shot">${x}</div>`}).join("")}
     </div>
-    ${s.length>1?`<div class="gallery-dots" aria-label="Ракурсы">
+    ${!o&&s.length>1?`<div class="gallery-steps" aria-label="Ракурсы">
       ${s.map((n,u)=>`<button type="button" data-slide="${u}" aria-label="Фото ${u+1}" aria-pressed="${u===0}"><span></span></button>`).join("")}
     </div>`:""}
     ${!o&&s.length>1?`<button class="icon-button gallery-arrow gallery-arrow--prev" type="button" data-gallery-step="-1" aria-label="Предыдущее фото">${c("back")}</button><button class="icon-button gallery-arrow gallery-arrow--next" type="button" data-gallery-step="1" aria-label="Следующее фото">${c("next")}</button>`:""}
