@@ -166,7 +166,7 @@
     </div>
     ${y.length?oe("История поиска",y):""}
     ${oe("Категории",xe)}
-  </div>`,e.focus({preventScroll:!0}),c.showModal()}function be(e){const t=y.findIndex(a=>a.toLocaleLowerCase("ru")===e.toLocaleLowerCase("ru"));t!==-1&&y.splice(t,1),y.unshift(e),y.length=Math.min(y.length,ne),C("search-history",y)}function We(e){L={...pe(e),size:A(e).size},c.innerHTML=`<div class="panel-top"><h2 id="dialog-title">Детали покупки</h2><button class="icon-button" type="button" data-close-dialog aria-label="Закрыть">${l("close")}</button></div>
+  </div>`,e.focus({preventScroll:!0}),c.showModal()}function be(e){const t=y.findIndex(a=>a.toLocaleLowerCase("ru")===e.toLocaleLowerCase("ru"));t!==-1&&y.splice(t,1),y.unshift(e),y.length=Math.min(y.length,ne),C("search-history",y)}function We(e){L={...pe(e),size:A(e).size},c.innerHTML=`<div class="panel-top"><h2 id="dialog-title" tabindex="-1" autofocus>Детали покупки</h2><button class="icon-button" type="button" data-close-dialog aria-label="Закрыть">${l("close")}</button></div>
     <div class="quick-summary">${E(e.colors[0].photos[0],e.name)}<div><p>${e.name}</p><strong>${v(e.price)}</strong></div></div>
     <form class="purchase quick-purchase" data-purchase="${e.id}">
       ${ge(e,L)}${me(e,L)}
