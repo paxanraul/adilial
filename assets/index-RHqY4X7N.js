@@ -73,7 +73,7 @@
         </div>
       </div>
     </div>
-  </footer>`}function Ge(){return`<section class="catalog-feature" aria-label="Подборка образов" data-gallery="catalog-feature">
+  </footer>`}function Ge(){return`<section class="shell catalog-feature" aria-label="Подборка образов" data-gallery="catalog-feature">
     <div class="gallery-track" tabindex="0" aria-label="Фото подборки">
       ${Ae.map(([e,t,a])=>`<a class="gallery-shot" draggable="false" href="${M(m.get(t))}">
         <img src="/adilial/images/${e}.webp" alt="${b(a)}" decoding="async" draggable="false">
