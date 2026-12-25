@@ -1,0 +1,11 @@
+dialog:has(.photo-viewer) {
+  background: transparent;
+}
+
+dialog:has(.photo-viewer)::backdrop {
+  background: rgb(0 0 0 / 42%);
+}
+
+.gallery-open[data-photo-pointer-focus]:focus {
+  outline: none;
+}
