@@ -2,5 +2,15 @@
 .card-actions,
 .gallery--detail .gallery-track,
 .card-preview-photo {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 4;
+}
+
+.product-card .gallery-track img,
+.gallery--detail .gallery-track img {
+  object-fit: contain;
+}
+
+.product-card .gallery-shot--framed img,
+.gallery--detail .gallery-shot--framed img {
+  transform: none;
 }
