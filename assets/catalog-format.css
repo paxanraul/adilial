@@ -9,8 +9,3 @@
 .gallery--detail .gallery-track img {
   object-fit: contain;
 }
-
-.product-card .gallery-shot--framed img,
-.gallery--detail .gallery-shot--framed img {
-  transform: none;
-}
