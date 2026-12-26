@@ -1,0 +1,6 @@
+.product-card .gallery-track,
+.card-actions,
+.gallery--detail .gallery-track,
+.card-preview-photo {
+  aspect-ratio: 4 / 3;
+}
