@@ -182,6 +182,32 @@
     },
     {
       "price": null,
+      "sizes": [],
+      "id": "chernyy-trikotazhnyy-komplekt",
+      "name": "Чёрный трикотажный комплект",
+      "category": "knit",
+      "colors": [
+        {
+          "name": "Чёрный",
+          "hex": "#222222",
+          "photos": [
+            "brief-set-fit",
+            "ghost-set-1207",
+            "ghost-1207",
+            "ghost-1208"
+          ],
+          "id": "0"
+        }
+      ],
+      "modelMeasurements": {
+        "height": 167,
+        "bust": 88,
+        "waist": 68,
+        "hips": 96
+      }
+    },
+    {
+      "price": null,
       "sizes": [
         "M/L"
       ],
