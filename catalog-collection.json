@@ -15,11 +15,7 @@
           "name": "Молочный",
           "hex": "#e7e0cc",
           "photos": [
-            "model-6246",
-            "ghost-1191-fit",
-            "model-6245",
-            "model-6209",
-            "model-6247"
+            "ghost-1191-fit-portrait"
           ],
           "id": "0"
         }
@@ -40,11 +36,7 @@
           "name": "Серо-голубой",
           "hex": "#c6d0d5",
           "photos": [
-            "model-6249",
-            "ghost-1190-fit",
-            "model-6248",
-            "model-6250",
-            "model-6251"
+            "ghost-1190-fit-portrait"
           ],
           "id": "0"
         }
@@ -65,11 +57,7 @@
           "name": "Графитовый",
           "hex": "#394655",
           "photos": [
-            "model-6252",
-            "ghost-1192",
-            "model-6253",
-            "model-6254",
-            "model-6255"
+            "ghost-1192-portrait"
           ],
           "id": "0"
         }
@@ -89,11 +77,7 @@
           "name": "Светло-серый",
           "hex": "#c5c6c8",
           "photos": [
-            "model-6257",
-            "ghost-1193-fit",
-            "model-6256",
-            "model-6259",
-            "model-6258"
+            "ghost-1193-fit-portrait"
           ],
           "id": "0"
         }
@@ -113,11 +97,7 @@
           "name": "Синий меланж",
           "hex": "#506881",
           "photos": [
-            "model-6260",
-            "ghost-1194-fit",
-            "model-6261",
-            "model-6263",
-            "model-6262"
+            "ghost-1194-fit-portrait"
           ],
           "id": "0"
         }
@@ -136,9 +116,9 @@
           "name": "Коричневый",
           "hex": "#73605a",
           "photos": [
-            "ghost-set-1205",
-            "ghost-1205",
-            "ghost-1206"
+            "ghost-set-1205-portrait",
+            "ghost-1205-portrait",
+            "ghost-1206-portrait"
           ],
           "id": "0"
         }
@@ -157,9 +137,9 @@
           "name": "Бежево-розовый",
           "hex": "#c4b1a6",
           "photos": [
-            "ghost-set-1202",
-            "ghost-1202",
-            "ghost-1204"
+            "ghost-set-1202-portrait",
+            "ghost-1202-portrait",
+            "ghost-1204-portrait"
           ],
           "id": "0"
         }
@@ -178,9 +158,9 @@
           "name": "Светло-серый",
           "hex": "#b5b4b1",
           "photos": [
-            "ghost-set-1199",
-            "ghost-1199",
-            "ghost-1200"
+            "ghost-set-1199-portrait",
+            "ghost-1199-portrait",
+            "ghost-1200-portrait"
           ],
           "id": "0"
         }
@@ -199,10 +179,9 @@
           "name": "Чёрный",
           "hex": "#222222",
           "photos": [
-            "brief-set-fit",
-            "ghost-set-1207",
-            "ghost-1207",
-            "ghost-1208"
+            "ghost-set-1207-portrait",
+            "ghost-1207-portrait",
+            "ghost-1208-portrait"
           ],
           "id": "0"
         }
@@ -229,12 +208,7 @@
           "name": "Светло-серый",
           "hex": "#c4c9c4",
           "photos": [
-            "model-6267",
-            "ghost-1188",
-            "model-6268",
-            "model-6264",
-            "model-6266",
-            "model-6265"
+            "ghost-1188-portrait"
           ],
           "id": "0"
         }
@@ -255,12 +229,7 @@
           "name": "Серо-зелёный",
           "hex": "#969b91",
           "photos": [
-            "model-6271",
-            "ghost-1187",
-            "model-6272",
-            "model-6273",
-            "model-6269",
-            "model-6270"
+            "ghost-1187-portrait"
           ],
           "id": "0"
         }
@@ -280,7 +249,7 @@
           "name": "Серо-зелёный",
           "hex": "#969d8f",
           "photos": [
-            "ghost-contrast"
+            "ghost-contrast-portrait"
           ],
           "id": "0"
         }
@@ -299,7 +268,7 @@
           "name": "Чёрный",
           "hex": "#22252b",
           "photos": [
-            "ghost-1183-fit"
+            "ghost-1183-fit-portrait"
           ],
           "id": "0"
         }
@@ -318,7 +287,7 @@
           "name": "Серо-синий",
           "hex": "#526477",
           "photos": [
-            "ghost-1180-matched"
+            "ghost-1180-matched-portrait"
           ],
           "id": "0"
         }
@@ -338,7 +307,7 @@
           "name": "Белый",
           "hex": "#efefec",
           "photos": [
-            "ghost-1196"
+            "ghost-1196-portrait"
           ],
           "id": "0"
         }
@@ -358,7 +327,7 @@
           "name": "Тёмно-синий",
           "hex": "#283750",
           "photos": [
-            "ghost-1178"
+            "ghost-1178-portrait"
           ],
           "id": "0"
         }
@@ -375,7 +344,7 @@
           "name": "Чёрный",
           "hex": "#20242b",
           "photos": [
-            "ghost-1213"
+            "ghost-1213-portrait"
           ]
         }
       ],
@@ -479,7 +448,7 @@
           "name": "Тёмно-синий",
           "hex": "#23314d",
           "photos": [
-            "ghost-1211"
+            "ghost-1211-portrait"
           ]
         }
       ],
@@ -583,7 +552,7 @@
           "name": "Тёмно-коричневый",
           "hex": "#2c292b",
           "photos": [
-            "ghost-brown-flare"
+            "ghost-brown-flare-portrait"
           ],
           "id": "0"
         }
@@ -697,7 +666,7 @@
           "name": "Серый",
           "hex": "#545e66",
           "photos": [
-            "ghost-1210"
+            "ghost-1210-portrait"
           ],
           "id": "0"
         }
@@ -764,7 +733,7 @@
           "name": "Чёрный",
           "hex": "#20242b",
           "photos": [
-            "ghost-1209"
+            "ghost-1209-portrait"
           ],
           "id": "0"
         }
@@ -831,7 +800,7 @@
           "name": "Чёрный",
           "hex": "#20242b",
           "photos": [
-            "ghost-1216"
+            "ghost-1216-portrait"
           ],
           "id": "0"
         }
@@ -898,7 +867,7 @@
           "name": "Серый",
           "hex": "#545e66",
           "photos": [
-            "ghost-1215"
+            "ghost-1215-portrait"
           ],
           "id": "0"
         }
@@ -946,25 +915,6 @@
         "M",
         "L"
       ]
-    },
-    {
-      "id": "test-photo",
-      "name": "Тестовое фото",
-      "category": "jeans",
-      "price": null,
-      "sizes": [],
-      "colors": [
-        {
-          "id": "photo",
-          "name": "Фото",
-          "hex": "#233244",
-          "photos": [
-            "test-photo-v2"
-          ]
-        }
-      ],
-      "stock": {},
-      "active": true
     }
   ],
   "acceptingOrders": false,
