@@ -15,8 +15,8 @@
           "name": "Молочный",
           "hex": "#e7e0cc",
           "photos": [
-            "ghost-1191-fit",
             "model-6246",
+            "ghost-1191-fit",
             "model-6245",
             "model-6209",
             "model-6247"
@@ -40,8 +40,8 @@
           "name": "Серо-голубой",
           "hex": "#c6d0d5",
           "photos": [
-            "ghost-1190-fit",
             "model-6249",
+            "ghost-1190-fit",
             "model-6248",
             "model-6250",
             "model-6251"
@@ -65,8 +65,8 @@
           "name": "Графитовый",
           "hex": "#394655",
           "photos": [
-            "ghost-1192",
             "model-6252",
+            "ghost-1192",
             "model-6253",
             "model-6254",
             "model-6255"
@@ -89,8 +89,8 @@
           "name": "Светло-серый",
           "hex": "#c5c6c8",
           "photos": [
-            "ghost-1193-fit",
             "model-6257",
+            "ghost-1193-fit",
             "model-6256",
             "model-6259",
             "model-6258"
@@ -113,8 +113,8 @@
           "name": "Синий меланж",
           "hex": "#506881",
           "photos": [
-            "ghost-1194-fit",
             "model-6260",
+            "ghost-1194-fit",
             "model-6261",
             "model-6263",
             "model-6262"
@@ -191,10 +191,10 @@
           "name": "Чёрный",
           "hex": "#222222",
           "photos": [
+            "brief-set-fit",
             "ghost-set-1207",
             "ghost-1207",
-            "ghost-1208",
-            "brief-set-fit"
+            "ghost-1208"
           ],
           "id": "0"
         }
@@ -220,8 +220,8 @@
           "name": "Светло-серый",
           "hex": "#c4c9c4",
           "photos": [
-            "ghost-1188",
             "model-6267",
+            "ghost-1188",
             "model-6268",
             "model-6264",
             "model-6266",
@@ -245,8 +245,8 @@
           "name": "Серо-зелёный",
           "hex": "#969b91",
           "photos": [
-            "ghost-1187",
             "model-6271",
+            "ghost-1187",
             "model-6272",
             "model-6273",
             "model-6269",
@@ -941,8 +941,8 @@
           "name": "Молочный",
           "hex": "#e3d8c6",
           "photos": [
-            "ghost-fur-ivory",
             "outerwear-1",
+            "ghost-fur-ivory",
             "outerwear-2"
           ],
           "id": "0"
@@ -951,8 +951,8 @@
           "name": "Графитовый",
           "hex": "#4b4949",
           "photos": [
-            "ghost-fur-charcoal",
-            "colors-1"
+            "colors-1",
+            "ghost-fur-charcoal"
           ],
           "id": "1"
         }
@@ -1010,8 +1010,8 @@
           "name": "Какао",
           "hex": "#523b31",
           "photos": [
-            "ghost-coat",
             "outerwear-3",
+            "ghost-coat",
             "outerwear-4"
           ],
           "id": "0"
@@ -1037,8 +1037,8 @@
           "name": "Серый",
           "hex": "#91908d",
           "photos": [
-            "ghost-cardigan-grey",
             "knit-1",
+            "ghost-cardigan-grey",
             "knit-2"
           ],
           "id": "0"
@@ -1047,8 +1047,8 @@
           "name": "Тёмно-синий",
           "hex": "#2b394b",
           "photos": [
-            "ghost-cardigan-navy",
-            "colors-3"
+            "colors-3",
+            "ghost-cardigan-navy"
           ],
           "id": "1"
         }
@@ -1074,8 +1074,8 @@
           "name": "Мокко",
           "hex": "#57433b",
           "photos": [
-            "ghost-dress-brown",
             "dresses-1",
+            "ghost-dress-brown",
             "dresses-2"
           ],
           "id": "0"
@@ -1084,8 +1084,8 @@
           "name": "Сланцевый",
           "hex": "#65686e",
           "photos": [
-            "ghost-dress-slate",
-            "colors-4"
+            "colors-4",
+            "ghost-dress-slate"
           ],
           "id": "1"
         }
@@ -1134,8 +1134,8 @@
           "name": "Бордовый",
           "hex": "#623342",
           "photos": [
-            "ghost-jumper",
             "knit-3",
+            "ghost-jumper",
             "knit-4"
           ],
           "id": "0"
@@ -1163,8 +1163,8 @@
           "name": "Чёрный",
           "hex": "#252526",
           "photos": [
-            "ghost-dress-wrap",
             "dresses-3",
+            "ghost-dress-wrap",
             "dresses-4"
           ],
           "id": "0"
@@ -1191,8 +1191,8 @@
           "name": "Чёрный",
           "hex": "#252525",
           "photos": [
-            "ghost-leggings",
             "leggings-1",
+            "ghost-leggings",
             "leggings-2"
           ],
           "id": "0"
