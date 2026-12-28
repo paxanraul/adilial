@@ -217,7 +217,8 @@
     {
       "price": null,
       "sizes": [
-        "M/L"
+        "M",
+        "L"
       ],
       "id": "ukorochennaya-kurtka-s-latskanami",
       "article": "932",
@@ -242,7 +243,8 @@
     {
       "price": null,
       "sizes": [
-        "M/L"
+        "M",
+        "L"
       ],
       "id": "ukorochennaya-kurtka-s-latskanami-sero-zelenaya",
       "article": "932",
@@ -266,7 +268,10 @@
     },
     {
       "price": null,
-      "sizes": [],
+      "sizes": [
+        "M",
+        "L"
+      ],
       "id": "kurtka-s-kontrastnym-vorotnikom",
       "name": "Куртка с контрастным воротником",
       "category": "outerwear",
