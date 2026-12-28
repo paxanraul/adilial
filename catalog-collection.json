@@ -125,7 +125,9 @@
     },
     {
       "price": null,
-      "sizes": [],
+      "sizes": [
+        "Единый размер"
+      ],
       "id": "korichnevyy-trikotazhnyy-komplekt",
       "name": "Коричневый трикотажный комплект с кружевом",
       "category": "knit",
@@ -144,7 +146,9 @@
     },
     {
       "price": null,
-      "sizes": [],
+      "sizes": [
+        "Единый размер"
+      ],
       "id": "bezhevo-rozovyy-trikotazhnyy-komplekt",
       "name": "Бежево-розовый трикотажный комплект с кружевом",
       "category": "knit",
@@ -163,7 +167,9 @@
     },
     {
       "price": null,
-      "sizes": [],
+      "sizes": [
+        "Единый размер"
+      ],
       "id": "svetlo-seryy-trikotazhnyy-komplekt",
       "name": "Светло-серый трикотажный комплект с кружевом",
       "category": "knit",
@@ -182,7 +188,9 @@
     },
     {
       "price": null,
-      "sizes": [],
+      "sizes": [
+        "Единый размер"
+      ],
       "id": "chernyy-trikotazhnyy-komplekt",
       "name": "Чёрный трикотажный комплект",
       "category": "knit",
