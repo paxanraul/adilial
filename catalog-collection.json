@@ -288,7 +288,9 @@
     },
     {
       "price": null,
-      "sizes": [],
+      "sizes": [
+        "Единый размер"
+      ],
       "id": "kurtka-kosuha-s-remnem",
       "name": "Чёрная куртка-косуха с ремнём",
       "category": "outerwear",
@@ -305,7 +307,9 @@
     },
     {
       "price": null,
-      "sizes": [],
+      "sizes": [
+        "Единый размер"
+      ],
       "id": "kurtka-kosuha-s-remnem-sero-sinyaya",
       "name": "Серо-синяя куртка-косуха с ремнём",
       "category": "outerwear",
@@ -314,7 +318,7 @@
           "name": "Серо-синий",
           "hex": "#526477",
           "photos": [
-            "ghost-1180"
+            "ghost-1180-matched"
           ],
           "id": "0"
         }
