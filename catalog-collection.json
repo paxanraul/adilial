@@ -322,7 +322,10 @@
     },
     {
       "price": null,
-      "sizes": [],
+      "sizes": [
+        "S",
+        "M"
+      ],
       "id": "steganaya-kurtka",
       "name": "Белая стёганая куртка на молнии",
       "category": "outerwear",
@@ -339,7 +342,10 @@
     },
     {
       "price": null,
-      "sizes": [],
+      "sizes": [
+        "S",
+        "M"
+      ],
       "id": "steganaya-kurtka-temno-sinyaya",
       "name": "Тёмно-синяя стёганая куртка на молнии",
       "category": "outerwear",
