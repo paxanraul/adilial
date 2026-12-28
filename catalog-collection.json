@@ -631,6 +631,274 @@
       ]
     },
     {
+      "id": "serye-bryuki-s-pugovicey",
+      "material": "54% полиэстер, 43% хлопок, 3% эластан",
+      "name": "Серые брюки с пуговицей",
+      "article": "269530",
+      "category": "trousers",
+      "modelMeasurements": {
+        "height": 167,
+        "bust": 88,
+        "waist": 68,
+        "hips": 96,
+        "size": "S (42-44)"
+      },
+      "colors": [
+        {
+          "name": "Серый",
+          "hex": "#545e66",
+          "photos": [
+            "ghost-1210"
+          ],
+          "id": "0"
+        }
+      ],
+      "measurementGuide": {
+        "photo": "studio-gray-tab",
+        "waist": [
+          95,
+          52,
+          218
+        ],
+        "hip": [
+          77,
+          107,
+          237
+        ],
+        "length": [
+          42,
+          361
+        ]
+      },
+      "measurements": [
+        [
+          "S",
+          32,
+          57,
+          101
+        ],
+        [
+          "M",
+          33,
+          59,
+          103
+        ],
+        [
+          "L",
+          35,
+          61,
+          105
+        ]
+      ],
+      "price": null,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "chernye-bryuki-s-pugovicey",
+      "material": "54% полиэстер, 43% хлопок, 3% эластан",
+      "name": "Чёрные брюки с пуговицей",
+      "article": "269530",
+      "category": "trousers",
+      "modelMeasurements": {
+        "height": 167,
+        "bust": 88,
+        "waist": 68,
+        "hips": 96,
+        "size": "S (42-44)"
+      },
+      "colors": [
+        {
+          "name": "Чёрный",
+          "hex": "#20242b",
+          "photos": [
+            "ghost-1209"
+          ],
+          "id": "0"
+        }
+      ],
+      "measurementGuide": {
+        "photo": "studio-black-tab",
+        "waist": [
+          107,
+          55,
+          212
+        ],
+        "hip": [
+          83,
+          110,
+          235
+        ],
+        "length": [
+          45,
+          360
+        ]
+      },
+      "measurements": [
+        [
+          "S",
+          32,
+          57,
+          101
+        ],
+        [
+          "M",
+          33,
+          59,
+          103
+        ],
+        [
+          "L",
+          35,
+          61,
+          105
+        ]
+      ],
+      "price": null,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "chernye-bryuki-na-shnurke",
+      "material": "54% полиэстер, 43% хлопок, 3% эластан",
+      "name": "Чёрные брюки на шнурке",
+      "article": "269573",
+      "category": "trousers",
+      "modelMeasurements": {
+        "height": 167,
+        "bust": 88,
+        "waist": 68,
+        "hips": 96,
+        "size": "S (42-44)"
+      },
+      "colors": [
+        {
+          "name": "Чёрный",
+          "hex": "#20242b",
+          "photos": [
+            "ghost-1216"
+          ],
+          "id": "0"
+        }
+      ],
+      "measurementGuide": {
+        "photo": "studio-black-drawstring",
+        "waist": [
+          104,
+          55,
+          215
+        ],
+        "hip": [
+          84,
+          110,
+          235
+        ],
+        "length": [
+          45,
+          355
+        ]
+      },
+      "measurements": [
+        [
+          "S",
+          32,
+          58,
+          101
+        ],
+        [
+          "M",
+          33,
+          60,
+          102
+        ],
+        [
+          "L",
+          34,
+          62,
+          103
+        ]
+      ],
+      "price": null,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "serye-bryuki-na-shnurke",
+      "material": "54% полиэстер, 43% хлопок, 3% эластан",
+      "name": "Серые брюки на шнурке",
+      "article": "263552",
+      "category": "trousers",
+      "modelMeasurements": {
+        "height": 167,
+        "bust": 88,
+        "waist": 68,
+        "hips": 96,
+        "size": "S (42-44)"
+      },
+      "colors": [
+        {
+          "name": "Серый",
+          "hex": "#545e66",
+          "photos": [
+            "ghost-1215"
+          ],
+          "id": "0"
+        }
+      ],
+      "measurementGuide": {
+        "photo": "studio-gray-drawstring",
+        "waist": [
+          93,
+          50,
+          224
+        ],
+        "hip": [
+          77,
+          105,
+          241
+        ],
+        "length": [
+          40,
+          363
+        ]
+      },
+      "measurements": [
+        [
+          "S",
+          34,
+          56,
+          100
+        ],
+        [
+          "M",
+          36,
+          59,
+          102
+        ],
+        [
+          "L",
+          37,
+          62,
+          103
+        ]
+      ],
+      "price": null,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
       "id": "test-photo",
       "name": "Тестовое фото",
       "category": "jeans",
